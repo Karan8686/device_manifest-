@@ -32,4 +32,7 @@
     <!-- Hardware (unchanged from pablo) -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="pablo" revision="lineage-23.0" />
 
+    <!-- Signing Keys (private) -->
+    <project path="vendor/lineage-priv" name="vendor_lineage-priv" remote="karan" revision="16" />
+
 </manifest>
